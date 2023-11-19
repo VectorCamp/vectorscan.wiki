@@ -11,7 +11,7 @@ In order to build on Debian/Ubuntu make sure you install the following build-dep
 $ sudo apt build-essential cmake ragel pkg-config libsqlite3-dev libpcap-dev
 ```
 
-## Common Dependencies (Other)
+## Common Dependencies (Other distributions)
 
 TBD
 
