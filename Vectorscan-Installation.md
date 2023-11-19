@@ -27,7 +27,3 @@ TBD
 ## Alpine
 
 TBD
-
-## MacOS X (Apple M1/M2/M3 CPUs only!)
-
-TBD
