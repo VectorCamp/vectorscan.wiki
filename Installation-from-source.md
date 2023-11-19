@@ -3,19 +3,20 @@
 The build system has recently been refactored to be more modular and easier to extend. For that reason,
 some small but necessary changes were made that might break compatibility with how Hyperscan was built.
 
-## Common Dependencies (Debian/Ubuntu)
+## Install Common Dependencies
 
+### Debian/Ubuntu
 In order to build on Debian/Ubuntu make sure you install the following build-dependencies
 
 ```
 $ sudo apt build-essential cmake ragel pkg-config libsqlite3-dev libpcap-dev
 ```
 
-## Common Dependencies (Other distributions)
+### Other distributions
 
 TBD
 
-## Common Dependencies (MacOS X M1/M2/M3 CPUs only)
+### MacOS X (M1/M2/M3 CPUs only)
 
 Assuming an existing HomeBrew installation:
 
