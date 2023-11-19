@@ -1,7 +1,7 @@
 Welcome to the Vectorscan wiki!
 
-[Installation from package Instructions](Vectorscan-Installation-from-package)
+[Installation from package Instructions](Installation-from-package)
 
-[Installation from source Instructions](Vectorscan-Installation-from-source)
+[Installation from source Instructions](Installation-from-source)
 
 [Vectorscan Benchmarks](Benchmarks)
