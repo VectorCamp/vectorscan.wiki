@@ -27,3 +27,11 @@ TBD
 ## Alpine
 
 TBD
+
+## MacOS X (HomeBrew)
+
+This assumes an existing HomeBrew installation
+
+```
+% brew show vectorscan
+```
