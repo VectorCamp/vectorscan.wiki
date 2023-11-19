@@ -1,6 +1,6 @@
 Welcome to the Vectorscan wiki!
 
-# Installation
+# Installation from package
 
 ## Debian/Ubuntu
 
